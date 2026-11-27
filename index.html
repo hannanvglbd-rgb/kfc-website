@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব (KFC) — ঐক্য, বন্ধুত্ব ও সমাজকল্যাণে একসাথে।">
+  <title>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব | KFC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#087f5b;--deep:#064e3b;--gold:#f4b942;--ink:#172b25;--muted:#64746e;--paper:#f6faf8}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"Hind Siliguri",sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e6eee9}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--green),var(--deep));color:white;display:grid;place-items:center;font-size:19px;letter-spacing:1px;box-shadow:0 7px 18px #087f5b33}
+    .brand small{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:-5px}
+    nav{display:flex;gap:24px;align-items:center;font-size:15px}nav a:hover{color:var(--green)}.nav-cta,.btn{background:var(--green);color:#fff;padding:11px 20px;border-radius:10px;font-weight:600;display:inline-block}.nav-cta:hover,.btn:hover{background:var(--deep)}
+    .hero{background:radial-gradient(circle at 80% 20%,#1e9b7333,transparent 32%),linear-gradient(125deg,#063d30,#087f5b 65%,#0b9469);color:#fff;padding:88px 0 94px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px}.eyebrow{color:#d8f5e8;font-weight:600;letter-spacing:.5px}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.17;margin:14px 0 18px}.hero p{font-size:18px;color:#e2f5ec;max-width:620px;margin:0 0 28px}.hero .btn{background:var(--gold);color:#26352e}.hero .btn:hover{background:#ffd16b}
+    .hero-card{background:#ffffff16;border:1px solid #ffffff35;border-radius:24px;padding:30px;backdrop-filter:blur(8px);text-align:center}.hero-mark{width:150px;height:150px;margin:0 auto 18px;border:2px solid #ffffff9c;border-radius:50%;display:grid;place-items:center;font-size:42px;font-weight:700;box-shadow:inset 0 0 0 9px #ffffff12}.hero-card strong{font-size:22px;display:block}.hero-card span{color:#d8f5e8}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .tag{color:var(--green);font-weight:700}.section-head h2{font-size:34px;margin:7px 0 8px}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-panel{background:var(--paper);padding:30px;border-radius:20px;border:1px solid #e5f0ea}.about-panel h3{margin-top:0;font-size:24px}.about-panel p{color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.stat{background:#fff;border:1px solid #e4eee8;border-radius:16px;padding:22px;text-align:center}.stat b{display:block;color:var(--green);font-size:30px}.stat span{color:var(--muted);font-size:14px}
+    .activities{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid #e5eee9;border-radius:18px;padding:25px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #0a57351a}.icon{width:48px;height:48px;border-radius:14px;background:#e4f5ed;color:var(--green);display:grid;place-items:center;font-size:24px}.card h3{margin:15px 0 7px}.card p{color:var(--muted);margin:0}
+    .join{background:linear-gradient(120deg,#073f31,#087f5b);color:#fff;text-align:center;padding:62px 20px;border-radius:24px}.join h2{font-size:32px;margin:0 0 10px}.join p{color:#d9f1e6;margin:0 auto 22px;max-width:620px}.join .btn{background:var(--gold);color:#24362e}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-item{min-height:180px;border-radius:18px;background:linear-gradient(135deg,#d9eee4,#a7d9c2);display:grid;place-items:center;color:#28664c;font-weight:600;border:1px dashed #83b99e;text-align:center;padding:20px}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-box{background:#fff;border:1px solid #e5eee9;border-radius:18px;padding:26px}.contact-box p{color:var(--muted);margin:8px 0}.contact-box strong{color:var(--deep)}
+    footer{background:#062f25;color:#d8eee4;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px}.footer-row span{color:#a9c9bb}
+    @media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:62px 0}.hero-card{max-width:420px;margin:auto}.cards{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.cards,.gallery-grid{grid-template-columns:1fr}.section-head h2{font-size:29px}section{padding:58px 0}.nav{height:68px}.brand{font-size:14px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><div class="logo">KFC</div><div>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব<small>KaiyarChala Friendship Club</small></div></a>
+    <nav><a href="#about">আমাদের সম্পর্কে</a><a href="#activities">কার্যক্রম</a><a href="#gallery">গ্যালারি</a><a href="#contact">যোগাযোগ</a></nav>
+    <a class="nav-cta" href="#join">সদস্য হোন</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div><div class="eyebrow">ঐক্য • বন্ধুত্ব • সহযোগিতা</div><h1>একসাথে গড়ি<br>একটি সুন্দর কৈয়ারচালা</h1><p>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব (KFC) — বন্ধুত্ব, পারস্পরিক সহযোগিতা ও সমাজের ইতিবাচক পরিবর্তনের প্রত্যয়ে একসাথে।</p><a class="btn" href="#about">আমাদের সম্পর্কে জানুন</a></div>
+      <div class="hero-card"><div class="hero-mark">KFC</div><strong>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব</strong><span>স্থাপিত: ২০১৪ ইং</span></div>
+    </div>
+  </section>
+  <section id="about"><div class="container">
+    <div class="section-head"><div class="tag">আমাদের পরিচয়</div><h2>বন্ধুত্ব থেকে সমাজের কল্যাণে</h2><p>একটি সুন্দর, ঐক্যবদ্ধ ও সহযোগিতাপূর্ণ সমাজ গড়ার প্রত্যয়ে আমাদের পথচলা।</p></div>
+    <div class="about-grid"><div class="about-panel"><h3>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব (KFC)</h3><p>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব একটি বন্ধুত্বভিত্তিক সামাজিক উদ্যোগ। পারস্পরিক সম্মান, ঐক্য, মানবিকতা ও এলাকার মানুষের পাশে থাকার মানসিকতাকে সামনে রেখে ক্লাবের কার্যক্রম পরিচালিত হবে।</p><p>এই ওয়েবসাইটে ক্লাবের পরিচিতি, চলমান উদ্যোগ, সংবাদ, ছবি এবং যোগাযোগের তথ্য প্রকাশ করা হবে।</p></div>
+      <div class="stats"><div class="stat"><b>২০১৪</b><span>প্রতিষ্ঠার বছর</span></div><div class="stat"><b>KFC</b><span>আমাদের পরিচয়</span></div><div class="stat"><b>ঐক্য</b><span>আমাদের শক্তি</span></div><div class="stat"><b>সেবা</b><span>আমাদের প্রত্যয়</span></div></div></div>
+  </div></section>
+  <section class="activities" id="activities"><div class="container">
+    <div class="section-head"><div class="tag">আমাদের উদ্যোগ</div><h2>কার্যক্রম ও আয়োজন</h2><p>ক্লাবের বাস্তব কার্যক্রম ও ভবিষ্যৎ উদ্যোগ এখানে নিয়মিত যুক্ত করা যাবে।</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🤝</div><h3>সামাজিক সহযোগিতা</h3><p>এলাকার মানুষের প্রয়োজনে পারস্পরিক সহযোগিতা ও পাশে থাকার উদ্যোগ।</p></article>
+      <article class="card"><div class="icon">🌱</div><h3>এলাকার উন্নয়ন</h3><p>পরিচ্ছন্নতা, সচেতনতা ও স্থানীয় উন্নয়নমূলক কাজে অংশগ্রহণ।</p></article>
+      <article class="card"><div class="icon">🎉</div><h3>সামাজিক আয়োজন</h3><p>বন্ধন দৃঢ় করতে মিলনমেলা, সাংস্কৃতিক ও ক্রীড়া আয়োজন।</p></article>
+    </div>
+  </div></section>
+  <section id="gallery"><div class="container"><div class="section-head"><div class="tag">স্মৃতির পাতায়</div><h2>ফটো গ্যালারি</h2><p>ক্লাবের অনুষ্ঠান ও কার্যক্রমের ছবি এখানে প্রকাশ করুন।</p></div>
+    <div class="gallery-grid"><div class="gallery-item">অনুষ্ঠানের ছবি যুক্ত করুন</div><div class="gallery-item">সামাজিক কার্যক্রমের ছবি যুক্ত করুন</div><div class="gallery-item">সদস্যদের ছবি যুক্ত করুন</div></div>
+  </div></section>
+  <section id="join"><div class="container"><div class="join"><h2>আমাদের সাথে যুক্ত হোন</h2><p>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাবের কার্যক্রমে অংশ নিতে বা সহযোগিতা করতে আমাদের সাথে যোগাযোগ করুন।</p><a class="btn" href="#contact">যোগাযোগ করুন</a></div></div></section>
+  <section class="contact" id="contact"><div class="container"><div class="section-head"><div class="tag">যোগাযোগ</div><h2>আমাদের সাথে কথা বলুন</h2><p>নিচের তথ্যগুলো ক্লাবের সঠিক যোগাযোগের তথ্য দিয়ে আপডেট করুন।</p></div>
+    <div class="contact-grid"><div class="contact-box"><strong>কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব (KFC)</strong><p>ঠিকানা: কৈয়ারচালা, বাংলাদেশ</p><p>প্রতিষ্ঠিত: ২০১৪ ইং</p></div><div class="contact-box"><strong>যোগাযোগের তথ্য</strong><p>মোবাইল: [ক্লাবের নম্বর যুক্ত করুন]</p><p>ইমেইল: [ক্লাবের ইমেইল যুক্ত করুন]</p><p>ফেসবুক: [ফেসবুক পেজের লিংক যুক্ত করুন]</p></div></div>
+  </div></section>
+</main>
+<footer><div class="container footer-row"><div>© ২০২৬ কৈয়ারচালা ফ্রেন্ডশিপ ক্লাব (KFC). সর্বস্বত্ব সংরক্ষিত।</div><span>বন্ধুত্বে ঐক্য, কাজে অগ্রগতি</span></div></footer>
+</body>
+</html>
